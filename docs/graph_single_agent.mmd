@@ -1,0 +1,35 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	guard_in(guard_in)
+	agent(agent)
+	tools(tools)
+	reflect(reflect)
+	limit(limit)
+	nudge(nudge)
+	force_web(force_web)
+	finalize(finalize)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> guard_in;
+	agent -.-> finalize;
+	agent -.-> force_web;
+	agent -.-> limit;
+	agent -.-> nudge;
+	agent -.-> reflect;
+	agent -.-> tools;
+	force_web --> tools;
+	guard_in -.-> agent;
+	guard_in -.-> finalize;
+	limit --> finalize;
+	nudge --> agent;
+	reflect -.-> agent;
+	reflect -.-> finalize;
+	tools --> agent;
+	finalize --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

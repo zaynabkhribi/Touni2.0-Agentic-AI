@@ -1,0 +1,18 @@
+flowchart LR
+    U([Utilisateur]) --> UI[Interface Streamlit<br/>app_agent.py]
+    UI --> G{{Garde-fous d'entrée}}
+    G --> A[Agent unique<br/>LangGraph + LLM Groq]
+    A <-->|choisit, enchaîne,<br/>combine| T1[search_documents]
+    A <--> T2[query_database]
+    A <--> T3[web_search]
+    A -.->|bonus| T4[plan_itinerary<br/>agent planificateur]
+    T1 --> C[(Chroma<br/>PDF indexés)]
+    T2 --> S[(SQLite<br/>3 tables, lecture seule)]
+    T2 -.->|bonus MCP| M[[Serveur MCP<br/>query_database]]
+    M --> S
+    T3 --> W((DuckDuckGo<br/>ddgs))
+    A --> R[Vérification<br/>Reflection]
+    R -->|corrige| A
+    R --> F[Réponse + sources + trace]
+    F --> UI
+    MEM[(Mémoire de<br/>conversation)] <--> A
