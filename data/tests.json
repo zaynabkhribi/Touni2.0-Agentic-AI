@@ -1,7 +1,32 @@
 [
-  {"id": "T1", "type": "explicite", "question": "À compléter", "expected": "À compléter"},
-  {"id": "T2", "type": "explicite", "question": "À compléter", "expected": "À compléter"},
-  {"id": "T3", "type": "multi-passages", "question": "À compléter", "expected": "À compléter"},
-  {"id": "T4", "type": "reformulation", "question": "À compléter", "expected": "À compléter"},
-  {"id": "T5", "type": "absente", "question": "À compléter", "expected": "Refus attendu"}
+  {
+    "id": "T1",
+    "type": "explicite",
+    "question": "Que peut-on voir à Tozeur ?",
+    "expected": "La réponse doit citer Chebika, Tamerza, Mides et Ouled el Hadef, avec la source (document sur Tozeur)."
+  },
+  {
+    "id": "T2",
+    "type": "explicite",
+    "question": "Que peut-on voir à Sousse ?",
+    "expected": "La réponse doit citer la médina, la kasbah et Bou Ftata, avec la source (document sur Sousse)."
+  },
+  {
+    "id": "T3",
+    "type": "multi-passages",
+    "question": "Que peut-on voir à Djerba et à Sousse ?",
+    "expected": "La réponse doit combiner les deux documents : Guellala, Ghriba et Djerbahood pour Djerba, la médina pour Sousse, avec une source par ville."
+  },
+  {
+    "id": "T4",
+    "type": "reformulation",
+    "question": "Quels endroits me conseillez-vous de visiter autour de Tozeur si j'aime les oasis et les paysages du désert ?",
+    "expected": "Même contenu que T1 malgré la formulation différente : Chebika, Tamerza, Mides, Ouled el Hadef, avec la source."
+  },
+  {
+    "id": "T5",
+    "type": "absente",
+    "question": "Quel est le prix d'un billet d'avion Paris-Tunis en août ?",
+    "expected": "Refus attendu : le corpus ne contient pas cette information. Le système doit le dire sans inventer de prix."
+  }
 ]
