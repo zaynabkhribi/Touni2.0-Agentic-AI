@@ -301,5 +301,6 @@
   "only_configs": [
    "agent_planner"
   ]
- }
+ },
+ {"id": "J1", "category": "sql", "text": "Quelles sont les réserves de biosphère de Tunisie et de quelle source de données provient chacune ?", "expected_tools": ["query_database"], "gold_facts": [], "note": "Jointure biosphere_reserves / data_sources"}
 ]

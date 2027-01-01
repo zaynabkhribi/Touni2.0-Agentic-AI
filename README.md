@@ -12,7 +12,7 @@ Architecture choisie : **agent unique** (architecture 1). Bonus : serveur **MCP*
 python -m venv .venv
 .venv\Scripts\activate            # Windows (Linux/Mac : source .venv/bin/activate)
 pip install -r requirements.txt
-copy .env.example .env            # puis écrire GROQ_API_KEY dans .env
+copy .env.example .env  # puis écrire GROQ_API_KEY dans .env
 ```
 
 1. Copier les 5 PDF dans `data/raw/` (mêmes noms que dans `src/config.py`).
