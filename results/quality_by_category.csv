@@ -1,0 +1,13 @@
+category,Agent (documents),Agent unique (3 outils),Multi-agent (3 agents),RAG classique
+all three,0.5,0.5,,0.0
+docs+sql,0.75,0.75,1.0,0.0
+docs+web,0.5,1.0,,0.0
+documents,0.6,0.5,0.5,0.6
+error handling,1.0,1.0,,1.0
+guardrails,1.0,1.0,,1.0
+memory,0.5,1.0,,0.5
+out of scope,1.0,1.0,,0.5
+sql,0.167,1.0,1.0,0.0
+sql+web,0.0,1.0,,1.0
+unanswerable,1.0,1.0,,1.0
+web,0.667,0.667,1.0,1.0

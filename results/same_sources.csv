@@ -1,0 +1,3 @@
+config,questions,fact_recall,correctness_0_1,groundedness_0_1,hallucination_rate,tool_ok,status_ok,seconds,llm_calls,input_tokens,output_tokens,total_tokens
+classic_rag,8,0.733,0.625,0.625,0.5,1.0,0.75,10.662,2.0,1246.5,276.875,1523.375
+agent_docs,8,0.671,0.75,0.812,0.25,1.0,1.0,9.989,2.875,2909.875,276.5,3186.375
